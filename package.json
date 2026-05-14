@@ -1,0 +1,21 @@
+{
+  "name": "invoice-sorting",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Sanitized public case study for an AI-assisted invoice and receipt sorting system.",
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/validate-public-case-study.mjs",
+    "validate": "node scripts/validate-public-case-study.mjs"
+  },
+  "keywords": [
+    "ai",
+    "automation",
+    "case-study",
+    "finance-ops",
+    "invoice-processing",
+    "n8n",
+    "portfolio"
+  ],
+  "license": "SEE LICENSE IN LICENSE"
+}
